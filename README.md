@@ -128,6 +128,23 @@ O código inclui:
 
 ---
 
+## 👥 Integrantes do Projeto — UNIFACS
+
+**Alunos:**
+
+* Iago Assunção Amorim
+* João Henrique Araujo Carneiro da Cunha
+* Júlia Moreira Silva dos Santos
+* Marcos Caique Campelo de Miranda
+* Maria Eduarda Santos da Silva
+
+**Professor:**
+
+* Euclerio Barbosa Ornellas Filho
+* Cristiano Osinski
+
+---
+
 ## 📜 Licença
 
 Este projeto é livre para estudo e uso pessoal.
